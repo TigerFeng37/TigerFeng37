@@ -10,6 +10,7 @@
 - Parsons School of Design Alum.
 
 **🔭 I’m currently working on**
+- [Shiel](https://shiel.app) - Lightweight AI workspace for local models. Chat, image generation, and a coding agent in one app, with a native desktop client.
 - 🗺️ A Geographically-accurate Track Map of Greater Tokyo
 - 📁 An Interactive NYC Subway/Transit Archive
 - 📷 Working on my new photography site https://photos.feng.works
